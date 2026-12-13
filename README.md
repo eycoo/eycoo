@@ -2,6 +2,8 @@
 
 or **eycoo** on GitHub. Fifth-semester Artificial Intelligence Engineering undergraduate at Institut Teknologi Sepuluh Nopember (ITS), Surabaya.
 
+[![CD-TER real-data Manim animation across 40 BioEmu conformers](./assets/cdter_banner.gif)](https://eycoo.github.io/portfolio/)
+
 I work on deep learning research and applied AI systems, mostly around protein conformer selection, clinical audio, and representation learning on scarce or imbalanced data.
 
 ### What I work on
