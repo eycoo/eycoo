@@ -2,7 +2,7 @@
 
 or **eycoo** on GitHub. Fifth-semester Artificial Intelligence Engineering undergraduate at Institut Teknologi Sepuluh Nopember (ITS), Surabaya.
 
-[![Research overview animation covering CD-TER, MedSD, SIGAP-DIY, and PASS](./assets/research_overview_v2.gif)](https://eycoo.github.io/portfolio/)
+[![Research overview animation covering CD-TER, MedSD, SIGAP-DIY, and PASS](./assets/research_overview_v3.gif)](https://eycoo.github.io/portfolio/)
 
 I work on deep learning research and applied AI systems, mostly around protein conformer selection, clinical audio, and representation learning on scarce or imbalanced data.
 
